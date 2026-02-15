@@ -1,0 +1,17 @@
+# Antiparticle (LocalGravity)
+**Type:** VS Code Extension
+**Description:**
+LocalGravity is an autonomous, local-first AI agent extension for VS Code. It connects to a local Ollama server to act as a coding assistant that can plan, execute, and verify coding tasks directly within your editor.
+
+**Key Features:**
+- **Local-First:** Runs entirely offline using Ollama models (recommended: qwen2.5-coder).
+- **Autonomous Execution:** Can generate plans, write code, and create files automatically (when "Auto Execute" is enabled).
+- **Plan & Review:** Generates implementation plans for user review before execution.
+- **Verification:** Includes a verification system to ensure generated code works.
+
+**How to Use:**
+1.  **Prerequisites:** Ensure VS Code, Node.js, and Ollama are installed.
+2.  **Setup Ollama:** Run `ollama serve` and pull a model (e.g., `ollama pull qwen2.5-coder:32b`).
+3.  **Launch:** Open the folder in VS Code (`Open_Dev_Env.bat`) and press **F5** to start the Extension Development Host.
+4.  **Interact:** Open the "LocalGravity" sidebar, enter a task (e.g., "Create a Python script to scrape a website"), and click "Start Agent".
+5.  **Review:** Check `.localgravity/implementation_plan.md` for the agent's plan.

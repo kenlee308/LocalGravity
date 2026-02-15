@@ -1,0 +1,17 @@
+import os
+
+# Check if text.txt exists, if not create it
+if not os.path.exists("text.txt"):
+    with open("text.txt", "w") as f:
+        f.write("")
+
+# Append the US Constitution text to text.txt file
+constitution_text = """We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America."""
+
+with open("text.txt", "a") as f:
+    f.write("\n" + constitution_text)
+
+# Read and display the content
+with open("text.txt", "r") as f:
+    content = f.read()
+    print(content)

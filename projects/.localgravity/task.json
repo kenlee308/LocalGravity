@@ -1,0 +1,19 @@
+{
+  "intent": "Delete the file named text.txt from the filesystem",
+  "tasks": [
+    {
+      "id": 1,
+      "description": "Check if text.txt file exists in current directory",
+      "completed": false,
+      "type": "run_command",
+      "command": "ls -la text.txt"
+    },
+    {
+      "id": 2,
+      "description": "Delete the text.txt file",
+      "completed": false,
+      "type": "run_command",
+      "command": "rm text.txt"
+    }
+  ]
+}

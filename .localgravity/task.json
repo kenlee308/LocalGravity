@@ -1,0 +1,10 @@
+{
+  "intent": "Could not generate plan via LLM. Using fallback.",
+  "tasks": [
+    {
+      "id": 1,
+      "description": "Check LLM connection: Cannot read properties of undefined (reading 'message')",
+      "completed": false
+    }
+  ]
+}

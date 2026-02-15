@@ -1,0 +1,35 @@
+{
+  "qwen3:4b": {
+    "lastTested": "2026-01-30T06:27:58.401Z",
+    "results": [
+      {
+        "name": "JSON Compliance",
+        "passed": true,
+        "details": "Model generates valid JSON plans.",
+        "timestamp": "2026-01-30T06:24:22.908Z"
+      },
+      {
+        "name": "Code Generation",
+        "passed": true,
+        "details": "Model generates relevant code.",
+        "timestamp": "2026-01-30T06:24:23.795Z"
+      },
+      {
+        "name": "Tool Use (File I/O)",
+        "passed": false,
+        "details": "Model failed to select 'create_file' task.",
+        "timestamp": "2026-01-30T06:26:09.717Z"
+      },
+      {
+        "name": "Tool Use (Commands)",
+        "passed": true,
+        "details": "Verified commands: rm, echo",
+        "commandDetails": [
+          "rm",
+          "echo"
+        ],
+        "timestamp": "2026-01-30T06:27:58.401Z"
+      }
+    ]
+  }
+}
