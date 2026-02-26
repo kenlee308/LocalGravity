@@ -5,6 +5,8 @@
 **Description:**  
 LocalGravity is an autonomous, local-first AI coding agent for VS Code, leveraging Ollama for offline task execution. Created by Kenny Lee to extend his industrial engineering expertise into AI-assisted development, it promotes AI literacy by automating coding workflows while teaching verification and planning—key for workforce development in tech-heavy fields like drones and automation. Aligned with DOL initiatives, it empowers non-traditional coders to build collaboratively.
 
+https://www.youtube.com/watch?v=HhiVBejpeiE
+
 **Key Features:**  
 - **Local-First:** Offline operation with models like qwen2.5-coder.  
 - **Autonomous Execution:** Plans, codes, and verifies tasks.  
